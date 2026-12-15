@@ -16,6 +16,7 @@ Student working on ML and Python. I build AI agents: tools that take a task in p
 - [claude-skills](https://github.com/nivokvo/claude-skills): my own Claude Code skills (Python).
 - [voxel-engine](https://github.com/nivokvo/voxel-engine): a voxel sandbox game in the browser with a custom mesher, Web Worker chunk pipeline and tests (TypeScript, Three.js).
 - [svetokot](https://github.com/nivokvo/svetokot): a Telegram bot and Mini App for Sber smart lamps (JavaScript).
+- [crm-morning-report](https://github.com/nivokvo/crm-morning-report): a morning Telegram report on stuck and overdue Bitrix24 deals, grouped by manager (Python).
 - [excel-to-pdf-report](https://github.com/nivokvo/excel-to-pdf-report): turns a folder of Excel exports into one PDF report (Python).
 - [study-materials-bot](https://github.com/nivokvo/study-materials-bot): a Telegram bot that serves course materials (Python, aiogram 3).
 - [wolfram-report-generator](https://github.com/nivokvo/wolfram-report-generator): builds a 30-page technical report from project sources with ReportLab (Python).
