@@ -5,6 +5,7 @@ Student working on ML and Python. I build AI agents: tools that take a task in p
 ## Main projects
 
 - [nvkv](https://github.com/nivokvo/nvkv): my own workspace for working with AI, written in Rust. I give it a task, often by voice, and it splits the work between cheaper models and checks what they return.
+- [DotDive](https://github.com/nivokvo/dotdive): a Skydive-inspired experiment in controlling a Mac by voice. It finds the right button, acts once and checks what changed on screen before it says "done". It has small local examples and an MCP demo you can connect to your own assistant.
 - [job-hunt-agent](https://github.com/nivokvo/job-hunt-agent): an agent that looks for vacancies, writes cover letters, applies and sorts the replies. A live page with its numbers is at [nivokvo.github.io/job-agent](https://nivokvo.github.io/job-agent/).
 - [handy-glass](https://github.com/nivokvo/handy-glass): a fork of the offline speech-to-text app Handy with a native glass overlay that takes its colour from the wallpaper. It also holds a benchmark of 12 speech-recognition engines on 39 of my own dictations, plus a comparison of local LLMs for cleaning up the text.
 - [ai-from-scratch-book](https://github.com/nivokvo/ai-from-scratch-book): a Russian-language book of Jupyter notebooks that goes from first Python to transformers. Every chapter ends with exercises that check themselves.
